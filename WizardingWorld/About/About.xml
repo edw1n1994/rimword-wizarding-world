@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>위저딩 월드 (Wizarding World)</name>
+  <author>local</author>
+  <packageId>local.wizardingworld</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>개인용. 벽, 문, 바닥, 가구, 작업대, 의복과 인물 3종을 추가한다. 그림은 모두 새로 그렸다.</description>
+</ModMetaData>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>60</WorkToBuild>
+      <Cleanliness>-0.1</Cleanliness>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_Rush</defName>
+    <label>골풀 깔개</label>
+    <description>골풀을 엮어 깐 바닥.</description>
+    <texturePath>WW/Terrain/Rush</texturePath>
+    <costList>
+      <Hay>4</Hay>
+    </costList>
+    <uiOrder>2200</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>900</WorkToBuild>
+      <Beauty>1</Beauty>
+      <Flammability>0</Flammability>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_WornFlag</defName>
+    <label>닳은 판석</label>
+    <description>발길에 모서리가 닳은 판석.</description>
+    <texturePath>WW/Terrain/WornFlag</texturePath>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+    <color>(150,146,136)</color>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiOrder>2200</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>1300</WorkToBuild>
+      <Beauty>3</Beauty>
+      <Flammability>0</Flammability>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_Chequer</defName>
+    <label>체스판 바닥</label>
+    <description>밝고 어두운 돌을 번갈아 깐 바닥.</description>
+    <texturePath>WW/Terrain/Chequer</texturePath>
+    <costList>
+      <BlocksMarble>3</BlocksMarble>
+      <BlocksSlate>3</BlocksSlate>
+    </costList>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiOrder>2200</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <Beauty>3</Beauty>
+      <Flammability>0.32</Flammability>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_HouseCarpet_Gryffindor</defName>
+    <label>기숙사 양탄자(그리핀도르)</label>
+    <description>그리핀도르 색 양탄자.</description>
+    <texturePath>WW/Terrain/HouseCarpet</texturePath>
+    <costList>
+      <Cloth>7</Cloth>
+    </costList>
+    <color>(126,53,48)</color>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiOrder>2200</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <Beauty>3</Beauty>
+      <Flammability>0.32</Flammability>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_HouseCarpet_Hufflepuff</defName>
+    <label>기숙사 양탄자(후플푸프)</label>
+    <description>후플푸프 색 양탄자.</description>
+    <texturePath>WW/Terrain/HouseCarpet</texturePath>
+    <costList>
+      <Cloth>7</Cloth>
+    </costList>
+    <color>(184,151,74)</color>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiOrder>2200</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <Beauty>3</Beauty>
+      <Flammability>0.32</Flammability>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_HouseCarpet_Ravenclaw</defName>
+    <label>기숙사 양탄자(래번클로)</label>
+    <description>래번클로 색 양탄자.</description>
+    <texturePath>WW/Terrain/HouseCarpet</texturePath>
+    <costList>
+      <Cloth>7</Cloth>
+    </costList>
+    <color>(58,78,107)</color>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiOrder>2200</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <Beauty>3</Beauty>
+      <Flammability>0.32</Flammability>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_HouseCarpet_Slytherin</defName>
+    <label>기숙사 양탄자(슬리데린)</label>
+    <description>슬리데린 색 양탄자.</description>
+    <texturePath>WW/Terrain/HouseCarpet</texturePath>
+    <costList>
+      <Cloth>7</Cloth>
+    </costList>
+    <color>(60,91,71)</color>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiOrder>2200</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <Flammability>0.22</Flammability>
+      <WorkToBuild>200</WorkToBuild>
+      <Cleanliness>0.1</Cleanliness>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_Lino</defName>
+    <label>리놀륨</label>
+    <description>닦기 쉬운 얇은 바닥재.</description>
+    <texturePath>WW/Terrain/Lino</texturePath>
+    <costList>
+      <Cloth>2</Cloth>
+      <Steel>1</Steel>
+    </costList>
+    <researchPrerequisites>
+      <li>Electricity</li>
+    </researchPrerequisites>
+    <uiOrder>2200</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <Flammability>0.22</Flammability>
+      <WorkToBuild>400</WorkToBuild>
+      <Beauty>2</Beauty>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_Parquet</defName>
+    <label>쪽모이 마루</label>
+    <description>나무 조각을 짜 맞춘 마루.</description>
+    <texturePath>WW/Terrain/Parquet</texturePath>
+    <costList>
+      <WoodLog>5</WoodLog>
+    </costList>
+    <researchPrerequisites>
+      <li>Electricity</li>
+    </researchPrerequisites>
+    <uiOrder>2200</uiOrder>
+  </TerrainDef>
+</Defs>

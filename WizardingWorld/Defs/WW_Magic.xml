@@ -1,0 +1,786 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DamageDef>
+    <defName>WW_Damage_Curse</defName>
+    <label>저주</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <deathMessage>{0}이(가) 저주로 죽었습니다.</deathMessage>
+    <hediff>Bruise</hediff>
+    <defaultDamage>10</defaultDamage>
+    <harmsHealth>true</harmsHealth>
+    <makesBlood>false</makesBlood>
+  </DamageDef>
+  <HediffDef>
+    <defName>WW_Hediff_Impedimenta</defName>
+    <label>임페디멘타</label>
+    <description>몸이 물속에 잠긴 듯 느려진다.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.37, 0.66, 0.79)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>1</minSeverity>
+        <label>1단계</label>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.3</offset>
+          </li>
+        </capMods>
+        <statFactors>
+          <MeleeCooldownFactor>1.3</MeleeCooldownFactor>
+          <RangedCooldownFactor>1.3</RangedCooldownFactor>
+          <AimingDelayFactor>1.3</AimingDelayFactor>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <label>2단계</label>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.45</offset>
+          </li>
+        </capMods>
+        <statFactors>
+          <MeleeCooldownFactor>1.5</MeleeCooldownFactor>
+          <RangedCooldownFactor>1.5</RangedCooldownFactor>
+          <AimingDelayFactor>1.5</AimingDelayFactor>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>3</minSeverity>
+        <label>3단계</label>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.6</offset>
+          </li>
+        </capMods>
+        <statFactors>
+          <MeleeCooldownFactor>1.8</MeleeCooldownFactor>
+          <RangedCooldownFactor>1.8</RangedCooldownFactor>
+          <AimingDelayFactor>1.8</AimingDelayFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>WW_Hediff_Silencio</defName>
+    <label>사일렌시오</label>
+    <description>목소리가 나오지 않아 주문을 외울 수 없다.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.5, 0.56, 0.71)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Talking</capacity>
+            <setMax>0</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>WW_Hediff_Incarcerous</defName>
+    <label>인카르세러스</label>
+    <description>밧줄에 온몸이 묶여 움직일 수 없다.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.69, 0.54, 0.33)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <setMax>0</setMax>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <setMax>0</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>WW_Hediff_Somnium</defName>
+    <label>Somnium</label>
+    <description>마법으로 깊이 잠들었다.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.54, 0.5, 0.77)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.1</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>WW_Hediff_Crucio</defName>
+    <label>크루시오의 고통</label>
+    <description>고문 저주가 일으키는 극심한 고통.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.77, 0.35, 0.78)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>1</minSeverity>
+        <label>1단계</label>
+        <painOffset>0.5</painOffset>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <label>2단계</label>
+        <painOffset>0.7</painOffset>
+      </li>
+      <li>
+        <minSeverity>3</minSeverity>
+        <label>3단계</label>
+        <painOffset>0.9</painOffset>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>WW_Hediff_Ferula</defName>
+    <label>페룰라</label>
+    <description>부목과 붕대가 뼈를 빠르게 붙인다.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.89, 0.84, 0.71)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>100</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+      <li Class="WizardingWorld.HediffCompProperties_Ferula" />
+    </comps>
+    <stages>
+      <li />
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>WW_Hediff_MagicusExtremos</defName>
+    <label>Magicus Extremos</label>
+    <description>마법 레벨이 잠시 올랐다.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.88, 0.72, 0.29)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>1</minSeverity>
+        <label>+1</label>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <label>+2</label>
+      </li>
+      <li>
+        <minSeverity>3</minSeverity>
+        <label>+3</label>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>WW_Hediff_Imperio</defName>
+    <label>임페리오</label>
+    <description>다른 사람의 뜻대로 움직이고 있다.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.79, 0.71, 0.29)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>3</maxSeverity>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600~600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+      <li Class="WizardingWorld.HediffCompProperties_Imperio" />
+    </comps>
+    <stages>
+      <li />
+    </stages>
+  </HediffDef>
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>WW_Field_Grow</defName>
+    <label>Celescere 구역</label>
+    <description>온실 작물이 빨리 자라는 구역.</description>
+    <thingClass>WizardingWorld.SpellField</thingClass>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>FloorCoverings</altitudeLayer>
+    <selectable>true</selectable>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>WW/Field/Grow</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <modExtensions>
+      <li Class="WizardingWorld.FieldExt">
+        <kind>Grow</kind>
+        <scaleToRadius>true</scaleToRadius>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>WW_Field_Ice</defName>
+    <label>마법 얼음</label>
+    <description>주변을 차갑게 하는 얼음. 녹지 않는다.</description>
+    <thingClass>WizardingWorld.SpellField</thingClass>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <selectable>true</selectable>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>WW/Field/Ice</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="WizardingWorld.FieldExt">
+        <kind>Heat</kind>
+        <minTemp>-20</minTemp>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>WW_Field_Flame</defName>
+    <label>푸른 불꽃</label>
+    <description>주변을 덥히는 불꽃. 번지지 않는다.</description>
+    <thingClass>WizardingWorld.SpellField</thingClass>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <selectable>true</selectable>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>WW/Field/Flame</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(110,150,225,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="WizardingWorld.FieldExt">
+        <kind>Heat</kind>
+        <maxTemp>28</maxTemp>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>WW_Field_Light</defName>
+    <label>루모스의 빛</label>
+    <description>시전자를 따라다니는 빛.</description>
+    <thingClass>WizardingWorld.SpellField</thingClass>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Floor</altitudeLayer>
+    <selectable>true</selectable>
+    <drawerType>RealtimeOnly</drawerType>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(244,236,192,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="WizardingWorld.FieldExt">
+        <kind>Light</kind>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>WW_ProtegoTotalum_1</defName>
+    <label>프로테고 토탈룸</label>
+    <description>밖에서 날아오는 투사체를 막는 보호 구역.</description>
+    <thingClass>Building</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <useHitPoints>false</useHitPoints>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <selectable>true</selectable>
+    <rotatable>false</rotatable>
+    <destroyable>true</destroyable>
+    <graphicData>
+      <texPath>WW/Field/Dome</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <building>
+      <isInert>true</isInert>
+      <deconstructible>false</deconstructible>
+      <claimable>false</claimable>
+    </building>
+    <comps>
+      <li Class="CompProperties_Lifespan">
+        <lifespanTicks>3600</lifespanTicks>
+      </li>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <radius>3</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <interceptAirProjectiles>true</interceptAirProjectiles>
+        <hitPoints>250</hitPoints>
+        <rechargeHitPointsIntervalTicks>999999</rechargeHitPointsIntervalTicks>
+        <color>(0.5, 0.69, 0.88)</color>
+        <minAlpha>0.2</minAlpha>
+        <drawWithNoSelection>true</drawWithNoSelection>
+        <alwaysShowHitpointsGizmo>true</alwaysShowHitpointsGizmo>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>WW_ProtegoTotalum_2</defName>
+    <label>프로테고 토탈룸</label>
+    <description>밖에서 날아오는 투사체를 막는 보호 구역.</description>
+    <thingClass>Building</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <useHitPoints>false</useHitPoints>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <selectable>true</selectable>
+    <rotatable>false</rotatable>
+    <destroyable>true</destroyable>
+    <graphicData>
+      <texPath>WW/Field/Dome</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <building>
+      <isInert>true</isInert>
+      <deconstructible>false</deconstructible>
+      <claimable>false</claimable>
+    </building>
+    <comps>
+      <li Class="CompProperties_Lifespan">
+        <lifespanTicks>4800</lifespanTicks>
+      </li>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <radius>4</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <interceptAirProjectiles>true</interceptAirProjectiles>
+        <hitPoints>400</hitPoints>
+        <rechargeHitPointsIntervalTicks>999999</rechargeHitPointsIntervalTicks>
+        <color>(0.5, 0.69, 0.88)</color>
+        <minAlpha>0.2</minAlpha>
+        <drawWithNoSelection>true</drawWithNoSelection>
+        <alwaysShowHitpointsGizmo>true</alwaysShowHitpointsGizmo>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>WW_ProtegoTotalum_3</defName>
+    <label>프로테고 토탈룸</label>
+    <description>밖에서 날아오는 투사체를 막는 보호 구역.</description>
+    <thingClass>Building</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <useHitPoints>false</useHitPoints>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <selectable>true</selectable>
+    <rotatable>false</rotatable>
+    <destroyable>true</destroyable>
+    <graphicData>
+      <texPath>WW/Field/Dome</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <building>
+      <isInert>true</isInert>
+      <deconstructible>false</deconstructible>
+      <claimable>false</claimable>
+    </building>
+    <comps>
+      <li Class="CompProperties_Lifespan">
+        <lifespanTicks>6000</lifespanTicks>
+      </li>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <radius>5</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <interceptAirProjectiles>true</interceptAirProjectiles>
+        <hitPoints>600</hitPoints>
+        <rechargeHitPointsIntervalTicks>999999</rechargeHitPointsIntervalTicks>
+        <color>(0.5, 0.69, 0.88)</color>
+        <minAlpha>0.2</minAlpha>
+        <drawWithNoSelection>true</drawWithNoSelection>
+        <alwaysShowHitpointsGizmo>true</alwaysShowHitpointsGizmo>
+      </li>
+    </comps>
+  </ThingDef>
+  <GameConditionDef>
+    <defName>WW_Condition_Rain</defName>
+    <label>마법 소나기</label>
+    <description>메텔로징크스가 부른 비가 내린다.</description>
+    <conditionClass>GameCondition_ForceWeather</conditionClass>
+    <weatherDef>Rain</weatherDef>
+    <endMessage>마법 소나기이(가) 걷혔습니다.</endMessage>
+    <canBePermanent>false</canBePermanent>
+  </GameConditionDef>
+  <GameConditionDef>
+    <defName>WW_Condition_Fog</defName>
+    <label>마법 안개</label>
+    <description>Nebulus가 부른 안개가 끼었다.</description>
+    <conditionClass>GameCondition_ForceWeather</conditionClass>
+    <weatherDef>Fog</weatherDef>
+    <endMessage>마법 안개이(가) 걷혔습니다.</endMessage>
+    <canBePermanent>false</canBePermanent>
+  </GameConditionDef>
+  <SkillDef>
+    <defName>WW_Skill_Magic</defName>
+    <skillLabel>마법</skillLabel>
+    <description>주문의 위력과 성공률. 주문을 외우면 오르고, 쓰지 않아도 떨어지지 않는다. 마법 재능이 있어야 배울 수 있다.</description>
+    <neverDisabledBasedOnWorkTypes>true</neverDisabledBasedOnWorkTypes>
+    <listOrder>5</listOrder>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;마법</li>
+        <li>subject-&gt;주문</li>
+        <li>subject-&gt;지팡이 다루기</li>
+        <li>subject-&gt;변신술</li>
+        <li>subject-&gt;보호 마법</li>
+        <li>subject-&gt;치유 주문</li>
+      </rulesStrings>
+    </generalRules>
+  </SkillDef>
+  <TraitDef>
+    <defName>WW_Trait_Magical</defName>
+    <commonality>1</commonality>
+    <degreeDatas>
+      <li>
+        <label>마법 재능</label>
+        <labelFemale>마녀</labelFemale>
+        <labelMale>마법사</labelMale>
+        <description>{PAWN_nameDef}은(는) 마법을 쓸 수 있다. 주문을 외우면 마법 기술이 오른다.</description>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+  <ResearchTabDef>
+    <defName>WW_ResearchTab</defName>
+    <label>마법</label>
+    <generalTitle>마법 연구</generalTitle>
+    <generalDescription>주문과 마법 가구를 해금하는 연구.</generalDescription>
+  </ResearchTabDef>
+  <ResearchProjectDef>
+    <defName>WW_R_Basic</defName>
+    <label>기초 마법학</label>
+    <description>지팡이를 쥐는 법과 짧은 주문을 정리한다. 1단계 주문이 열린다.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>WW_ResearchTab</tab>
+    <researchViewX>0</researchViewX>
+    <researchViewY>1</researchViewY>
+    <customUnlockTexts>
+      <li>임페디멘타</li>
+      <li>디핀도</li>
+      <li>인센디오</li>
+      <li>Bluebell Flames</li>
+      <li>레파로</li>
+      <li>Celescere</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>WW_R_Healing</defName>
+    <label>기초 치유 마법</label>
+    <description>상처와 부러진 뼈를 마법으로 다루는 법을 배운다. 치유 주문이 열린다.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>WW_ResearchTab</tab>
+    <researchViewX>1</researchViewX>
+    <researchViewY>2</researchViewY>
+    <prerequisites>
+      <li>WW_R_Basic</li>
+    </prerequisites>
+    <customUnlockTexts>
+      <li>에피스키</li>
+      <li>페룰라</li>
+      <li>불네라 사넨투르</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>WW_R_General</defName>
+    <label>일반 마법학</label>
+    <description>긴 주문과 넓은 효과를 다룬다. 2단계 주문이 열린다.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>WW_ResearchTab</tab>
+    <researchViewX>1</researchViewX>
+    <researchViewY>1</researchViewY>
+    <prerequisites>
+      <li>WW_R_Basic</li>
+    </prerequisites>
+    <requiredResearchBuilding>WW_Study_SpellDesk</requiredResearchBuilding>
+    <customUnlockTexts>
+      <li>사일렌시오</li>
+      <li>콘프린고</li>
+      <li>오블리비아테</li>
+      <li>Somnium</li>
+      <li>Glacius</li>
+      <li>Apparition</li>
+      <li>Checking Charm</li>
+      <li>메텔로징크스</li>
+      <li>Nebulus</li>
+      <li>Herbivicus</li>
+      <li>알로호모라</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>WW_R_Defence</defName>
+    <label>어둠의 마법 방어술</label>
+    <description>적을 제압하고 저주를 막는 법을 배운다. 방어 주문이 열린다.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>WW_ResearchTab</tab>
+    <researchViewX>2</researchViewX>
+    <researchViewY>0</researchViewY>
+    <prerequisites>
+      <li>WW_R_General</li>
+    </prerequisites>
+    <requiredResearchBuilding>WW_Study_SpellDesk</requiredResearchBuilding>
+    <customUnlockTexts>
+      <li>스투페파이</li>
+      <li>엑스펠리아르무스</li>
+      <li>프로테고</li>
+      <li>프로테고 토탈룸</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>WW_R_Advanced</defName>
+    <label>심화 마법학</label>
+    <description>가장 어려운 주문을 다룬다. 3단계 주문이 열린다.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>WW_ResearchTab</tab>
+    <researchViewX>2</researchViewX>
+    <researchViewY>1</researchViewY>
+    <prerequisites>
+      <li>WW_R_General</li>
+    </prerequisites>
+    <requiredResearchBuilding>WW_Study_SpellDesk</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>WW_Study_Pensieve</li>
+    </requiredResearchFacilities>
+    <customUnlockTexts>
+      <li>인카르세러스</li>
+      <li>Magicus Extremos</li>
+      <li>피에르토툼 로코모토르</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>WW_R_Dark</defName>
+    <label>어둠 마법</label>
+    <description>금지된 저주를 연구한다. 어둠 마법이 열린다.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>WW_ResearchTab</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>0</researchViewY>
+    <prerequisites>
+      <li>WW_R_Defence</li>
+      <li>WW_R_Advanced</li>
+    </prerequisites>
+    <requiredResearchBuilding>WW_Study_SpellDesk</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>WW_Study_Pensieve</li>
+    </requiredResearchFacilities>
+    <customUnlockTexts>
+      <li>임페리오</li>
+      <li>섹튬셈프라</li>
+      <li>크루시오</li>
+      <li>아바다 케다브라</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_Study_Pensieve</defName>
+    <label>펜시브</label>
+    <description>기억을 담아 들여다보는 돌 대야. 주문 연구대 가까이에 두면 심화 마법학을 연구할 수 있다.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Production</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/Pensieve</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <size>(1,1)</size>
+    <costList>
+      <BlocksGranite>40</BlocksGranite>
+      <Silver>60</Silver>
+    </costList>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>4000</WorkToBuild>
+      <Mass>40</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <researchPrerequisites>
+      <li>WW_R_General</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <maxSimultaneous>1</maxSimultaneous>
+        <maxDistance>8</maxDistance>
+        <statOffsets>
+          <ResearchSpeedFactor>0.1</ResearchSpeedFactor>
+        </statOffsets>
+      </li>
+    </comps>
+  </ThingDef>
+  <FleshTypeDef>
+    <defName>WW_Flesh_Stone</defName>
+    <corpseCategory>CorpsesAnimal</corpseCategory>
+    <damageEffecter>Damage_HitMechanoid</damageEffecter>
+    <isOrganic>false</isOrganic>
+  </FleshTypeDef>
+  <ThingDef ParentName="BasePawn">
+    <defName>WW_Sentinel</defName>
+    <label>돌 파수병</label>
+    <description>주문으로 깨어난 석상. 정한 자리를 지킨다.</description>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>200</Mass>
+      <MoveSpeed>2.8</MoveSpeed>
+      <Flammability>0</Flammability>
+      <ComfyTemperatureMin>-200</ComfyTemperatureMin>
+      <ComfyTemperatureMax>400</ComfyTemperatureMax>
+      <MeatAmount>0</MeatAmount>
+      <LeatherAmount>0</LeatherAmount>
+      <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
+      <ArmorRating_Heat>1</ArmorRating_Heat>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <ToxicResistance>1</ToxicResistance>
+    </statBases>
+    <tools>
+      <li>
+        <label>돌주먹</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>2.4</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>돌주먹</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>2.4</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <race>
+      <body>Lancer</body>
+      <fleshType>WW_Flesh_Stone</fleshType>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>Mechanoid</thinkTreeMain>
+      <needsRest>false</needsRest>
+      <hasGenders>false</hasGenders>
+      <foodType>None</foodType>
+      <baseBodySize>1.6</baseBodySize>
+      <baseHealthScale>1.4</baseHealthScale>
+      <lifeExpectancy>2500</lifeExpectancy>
+      <bloodDef>Filth_RubbleRock</bloodDef>
+      <lifeStageAges>
+        <li>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Scyther_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Scyther_Death</soundDeath>
+          <soundCall>Pawn_Mech_Scyther_Call</soundCall>
+          <def>MechanoidFullyFormed</def>
+        </li>
+      </lifeStageAges>
+    </race>
+    <comps>
+      <li Class="WizardingWorld.CompProperties_Sentinel" />
+    </comps>
+  </ThingDef>
+  <PawnKindDef>
+    <defName>WW_Sentinel</defName>
+    <label>돌 파수병</label>
+    <race>WW_Sentinel</race>
+    <combatPower>90</combatPower>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <canStrip>false</canStrip>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>WW/Animal/Sentinel</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>(1.9,1.9)</drawSize>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

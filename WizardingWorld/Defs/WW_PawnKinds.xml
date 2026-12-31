@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef ParentName="BasePlayerPawnKind">
+    <defName>WW_ShabbyWizard</defName>
+    <label>허름한 마법사</label>
+    <race>Human</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>35</combatPower>
+    <apparelRequired>
+      <li>WW_Apparel_DruidTunic</li>
+      <li>WW_Apparel_MossCloak</li>
+      <li>WW_Apparel_PointedHat</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>WW_Wizard</li>
+    </apparelTags>
+    <apparelMoney>0~0</apparelMoney>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <initialWillRange>0~1</initialWillRange>
+    <initialResistanceRange>10~17</initialResistanceRange>
+  </PawnKindDef>
+  <PawnKindDef ParentName="BasePlayerPawnKind">
+    <defName>WW_Apprentice</defName>
+    <label>견습생</label>
+    <race>Human</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>35</combatPower>
+    <apparelRequired>
+      <li>WW_Apparel_SchoolUniform</li>
+      <li>WW_Apparel_SchoolRobe_Gryffindor</li>
+      <li>WW_Apparel_HouseScarf_Gryffindor</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>WW_Wizard</li>
+    </apparelTags>
+    <apparelMoney>0~0</apparelMoney>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <initialWillRange>0~1</initialWillRange>
+    <initialResistanceRange>10~17</initialResistanceRange>
+  </PawnKindDef>
+  <PawnKindDef ParentName="BasePlayerPawnKind">
+    <defName>WW_Herbalist</defName>
+    <label>약초꾼</label>
+    <race>Human</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>35</combatPower>
+    <apparelRequired>
+      <li>WW_Apparel_DruidTunic</li>
+      <li>WW_Apparel_FeatherHood</li>
+      <li>WW_Apparel_BoneBelt</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>WW_Wizard</li>
+    </apparelTags>
+    <apparelMoney>0~0</apparelMoney>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <initialWillRange>0~1</initialWillRange>
+    <initialResistanceRange>10~17</initialResistanceRange>
+  </PawnKindDef>
+</Defs>

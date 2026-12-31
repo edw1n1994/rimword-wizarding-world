@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GenStepDef>
+    <defName>WW_GenStep_MagicForestObjects</defName>
+    <order>890</order>
+    <genStep Class="MagicForest.GenStep_ForestObjects">
+      <biome>WW_Biome_MagicForest</biome>
+      <objects>
+        <li><thingDef>WW_Natural_MossyLog</thingDef><countPer10kCells>7</countPer10kCells></li>
+        <li><thingDef>WW_Natural_MossyBoulder</thingDef><countPer10kCells>5</countPer10kCells></li>
+        <li><thingDef>WW_Natural_TwistedRoot</thingDef><countPer10kCells>10</countPer10kCells></li>
+      </objects>
+    </genStep>
+  </GenStepDef>
+</Defs>

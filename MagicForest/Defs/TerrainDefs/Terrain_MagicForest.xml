@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>WW_Terrain_ForestMould</defName>
+    <label>깊은 부엽토</label>
+    <texturePath>Terrain/Surfaces/WW_ForestMould</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <categoryType>Soil</categoryType>
+    <renderPrecedence>338</renderPrecedence>
+    <pathCost>3</pathCost>
+    <statBases><Beauty>-1</Beauty><BeautyOutdoors>1</BeautyOutdoors><Cleanliness>-1</Cleanliness></statBases>
+    <affordances><li>Light</li><li>Medium</li><li>Heavy</li><li>GrowSoil</li><li>Diggable</li></affordances>
+    <generatedFilth>Filth_Dirt</generatedFilth>
+    <fertility>1.2</fertility>
+    <takeFootprints>True</takeFootprints>
+    <tags><li>Soil</li></tags>
+  </TerrainDef>
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>WW_Terrain_DeepMoss</defName>
+    <label>짙은 이끼땅</label>
+    <texturePath>Terrain/Surfaces/WW_DeepMoss</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <categoryType>Soil</categoryType>
+    <renderPrecedence>316</renderPrecedence>
+    <pathCost>3</pathCost>
+    <statBases><Beauty>-1</Beauty><BeautyOutdoors>1</BeautyOutdoors><Cleanliness>-1</Cleanliness></statBases>
+    <affordances><li>Light</li><li>Medium</li><li>Heavy</li><li>GrowSoil</li><li>Diggable</li></affordances>
+    <generatedFilth>Filth_Dirt</generatedFilth>
+    <fertility>1.0</fertility>
+    <takeFootprints>True</takeFootprints>
+    <tags><li>Soil</li></tags>
+  </TerrainDef>
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>WW_Terrain_LeafLitter</defName>
+    <label>낙엽 덮인 흙</label>
+    <texturePath>Terrain/Surfaces/WW_LeafLitter</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <categoryType>Soil</categoryType>
+    <renderPrecedence>342</renderPrecedence>
+    <pathCost>2</pathCost>
+    <statBases><Beauty>-1</Beauty><BeautyOutdoors>1</BeautyOutdoors><Cleanliness>-1</Cleanliness></statBases>
+    <affordances><li>Light</li><li>Medium</li><li>Heavy</li><li>GrowSoil</li><li>Diggable</li></affordances>
+    <generatedFilth>Filth_Dirt</generatedFilth>
+    <fertility>0.9</fertility>
+    <takeFootprints>True</takeFootprints>
+    <tags><li>Soil</li></tags>
+  </TerrainDef>
+  <TerrainDef ParentName="NaturalTerrainBase">
+    <defName>WW_Terrain_BlackMire</defName>
+    <label>검은 진흙</label>
+    <texturePath>Terrain/Surfaces/WW_BlackMire</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <categoryType>Soil</categoryType>
+    <renderPrecedence>352</renderPrecedence>
+    <pathCost>14</pathCost>
+    <statBases><Beauty>-1</Beauty><BeautyOutdoors>1</BeautyOutdoors><Cleanliness>-1</Cleanliness></statBases>
+    <affordances><li>Light</li><li>GrowSoil</li><li>Diggable</li></affordances>
+    <generatedFilth>Filth_Dirt</generatedFilth>
+    <fertility>0.6</fertility>
+    <takeFootprints>True</takeFootprints>
+    <tags><li>Soil</li></tags>
+  </TerrainDef>
+</Defs>

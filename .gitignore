@@ -1,5 +1,8 @@
-# 공개 저장소이므로 MD만 올린다. 코드와 그림도 올리려면 아래 규칙을 바꾼다.
-*
-!*/
-!*.md
-!.gitignore
+__pycache__/
+*.pyc
+.DS_Store
+bin/
+obj/
+*.pdb
+.vscode/
+.claude/settings.local.json

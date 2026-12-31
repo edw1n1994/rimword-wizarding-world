@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_HandOfGlory</defName>
+    <label>영광의 손</label>
+    <description>쥔 사람에게만 빛을 비춘다는 메마른 손. 유리 진열장 안에 있다.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_HandOfGlory</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+      <Silver>40</Silver>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>6</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_GlassEye</defName>
+    <label>노려보는 의안</label>
+    <description>지나가는 사람을 따라 움직이는 유리 눈알.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_GlassEye</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+      <Silver>20</Silver>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_OpalNecklace</defName>
+    <label>저주받은 오팔 목걸이</label>
+    <description>만진 사람을 죽음으로 이끈다는 목걸이.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_OpalNecklace</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>10</WoodLog>
+      <Silver>60</Silver>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_VanishingCabinet</defName>
+    <label>사라지는 캐비닛</label>
+    <description>짝이 되는 캐비닛과 이어지는 검은 장식장.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_VanishingCabinet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>80</WoodLog>
+      <Silver>50</Silver>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Tools</defName>
+    <label>녹슨 도구 걸이</label>
+    <description>가시가 돋은 녹슨 도구를 매단 걸이.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Tools</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>10</WoodLog>
+      <Steel>25</Steel>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-4</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Counter</defName>
+    <label>가게 계산대</label>
+    <description>장부와 저울이 놓인 검은 계산대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Counter</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>50</WoodLog>
+    </costList>
+    <size>(3,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_ShelfMasks</defName>
+    <label>사악한 가면 진열장</label>
+    <description>벽을 노려보는 가면을 늘어놓은 진열장.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_ShelfMasks</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_ShelfVenoms</defName>
+    <label>독약 진열장</label>
+    <description>색이 짙은 독약병을 채운 진열장.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_ShelfVenoms</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_ShelfHeads</defName>
+    <label>쪼그라든 머리 진열장</label>
+    <description>실에 매단 쪼그라든 머리를 늘어놓은 진열장.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_ShelfHeads</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_ShelfCandles</defName>
+    <label>독 양초 진열장</label>
+    <description>초록과 보라 불꽃이 타는 독 양초.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_ShelfCandles</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>3</Beauty>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(130,170,90,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_ShelfBones</defName>
+    <label>뼈 진열장</label>
+    <description>사람 뼈와 두개골을 늘어놓은 진열장.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_ShelfBones</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_ShelfKeys</defName>
+    <label>열쇠와 자물쇠 진열장</label>
+    <description>무엇을 여는지 알 수 없는 열쇠 다발.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_ShelfKeys</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SpiderCage</defName>
+    <label>거대 거미 우리</label>
+    <description>거대한 검은 거미가 든 쇠 우리.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SpiderCage</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>80</Steel>
+    </costList>
+    <size>(2,2)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-4</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SmallCage</defName>
+    <label>작은 쇠 우리</label>
+    <description>안에서 두 눈이 빛나는 우리.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SmallCage</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Bar</defName>
+    <label>선술집 바</label>
+    <description>술잔이 놓인 긴 바.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Bar</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(5,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>70</WoodLog>
+    </costList>
+    <size>(4,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Barrel</defName>
+    <label>낡은 술통</label>
+    <description>무엇이 들었는지 적히지 않은 술통.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Barrel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Crates</defName>
+    <label>낡은 상자 더미</label>
+    <description>표식을 긁어낸 상자 더미.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Crates</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Coffin</defName>
+    <label>관</label>
+    <description>뚜껑이 닫힌 어두운 관.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Coffin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>40</WoodLog>
+    </costList>
+    <size>(1,2)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-3</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_NailTray</defName>
+    <label>손톱 좌판</label>
+    <description>온전한 사람 손톱을 담은 쟁반.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_NailTray</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>10</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-3</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_QuestBoard</defName>
+    <label>의뢰 게시판</label>
+    <description>이름을 밝히지 않은 의뢰가 붙은 게시판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Misc</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_QuestBoard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_StreetLamp</defName>
+    <label>녹슨 가로등</label>
+    <description>누런 불빛이 흔들리는 가로등.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_StreetLamp</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>30</Steel>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>9</glowRadius>
+        <glowColor>(214,170,92,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_StreetSign</defName>
+    <label>녹턴 앨리 표지판</label>
+    <description>글씨가 닳은 낡은 나무 표지판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_StreetSign</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Portkey</defName>
+    <label>고정 포트키</label>
+    <description>돌 받침에 놓인 낡은 장화. 정해 둔 두 장소를 잇는다.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Misc</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Portkey</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <BlocksGranite>15</BlocksGranite>
+      <Leather_Plain>10</Leather_Plain>
+      <Silver>100</Silver>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>3</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(110,150,190,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_AlleyGate</defName>
+    <label>다이애건 앨리 계단문</label>
+    <description>다이애건 앨리로 올라가는 계단. 지금은 사슬로 막혀 있다.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Misc</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_AlleyGate</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4,3)</drawSize>
+    </graphicData>
+    <costList>
+      <BlocksGranite>60</BlocksGranite>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Planks</defName>
+    <label>못질한 널빤지</label>
+    <description>길을 막은 널빤지.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Planks</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>10</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignHand</defName>
+    <label>간판(보긴 앤 버크)</label>
+    <description>보긴 앤 버크 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignHand</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignVenom</defName>
+    <label>간판(독약상)</label>
+    <description>독약상 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignVenom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignCandle</defName>
+    <label>간판(독 양초 가게)</label>
+    <description>독 양초 가게 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignCandle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignHead</defName>
+    <label>간판(쪼그라든 머리 가게)</label>
+    <description>쪼그라든 머리 가게 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignHead</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignKey</defName>
+    <label>간판(자물쇠 가게)</label>
+    <description>자물쇠 가게 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignKey</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignSpider</defName>
+    <label>간판(마법 생물 거래상)</label>
+    <description>마법 생물 거래상 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignSpider</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignWyvern</defName>
+    <label>간판(화이트 와이번)</label>
+    <description>화이트 와이번 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignWyvern</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignBone</defName>
+    <label>간판(뼈 가게)</label>
+    <description>뼈 가게 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignBone</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignCoin</defName>
+    <label>간판(장물 창고)</label>
+    <description>장물 창고 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignCoin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignGavel</defName>
+    <label>간판(경매장)</label>
+    <description>경매장 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignGavel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SignBed</defName>
+    <label>간판(하숙집)</label>
+    <description>하숙집 앞에 세운 매달린 간판.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SignBed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_TableVenoms</defName>
+    <label>독약 매대</label>
+    <description>작은 독약병과 주머니를 늘어놓은 매대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_TableVenoms</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_TableHerbs</defName>
+    <label>독초 매대</label>
+    <description>말린 독초와 뿌리를 묶어 놓은 매대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_TableHerbs</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_TableCurios</defName>
+    <label>저주받은 골동품 매대</label>
+    <description>의안, 반지, 가면이 뒤섞인 매대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_TableCurios</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_TableHeads</defName>
+    <label>쪼그라든 머리 매대</label>
+    <description>머리를 크기별로 늘어놓은 매대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_TableHeads</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_TableKeys</defName>
+    <label>열쇠와 자물쇠 매대</label>
+    <description>녹슨 자물쇠와 열쇠를 늘어놓은 매대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_TableKeys</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_TableCandles</defName>
+    <label>독 양초 매대</label>
+    <description>불을 붙이지 말라고 적힌 양초 매대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_TableCandles</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_TableBones</defName>
+    <label>뼈 매대</label>
+    <description>종류를 알 수 없는 뼈를 놓은 매대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_TableBones</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_TableLoot</defName>
+    <label>장물 매대</label>
+    <description>출처를 묻지 않는 물건을 늘어놓은 매대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_TableLoot</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_TableEmpty</defName>
+    <label>빈 매대</label>
+    <description>먼지만 쌓인 매대.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_TableEmpty</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>30</WoodLog>
+    </costList>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-1</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_StallPotions</defName>
+    <label>물약 노점</label>
+    <description>찢어진 천막을 친 골목의 노점.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_StallPotions</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>50</WoodLog>
+      <Cloth>20</Cloth>
+    </costList>
+    <size>(3,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_StallTrinkets</defName>
+    <label>부적 노점</label>
+    <description>찢어진 천막을 친 골목의 노점.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_StallTrinkets</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>50</WoodLog>
+      <Cloth>20</Cloth>
+    </costList>
+    <size>(3,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_StallMeat</defName>
+    <label>수상한 고기 노점</label>
+    <description>찢어진 천막을 친 골목의 노점.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_StallMeat</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(5,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>50</WoodLog>
+      <Cloth>20</Cloth>
+    </costList>
+    <size>(3,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Basket</defName>
+    <label>잡동사니 바구니</label>
+    <description>약초와 뼈를 담아 파는 바구니.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Basket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_BookPile</defName>
+    <label>금서 더미</label>
+    <description>표지가 벗겨진 책 더미.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_BookPile</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_SkullPost</defName>
+    <label>해골 받침대</label>
+    <description>두개골을 꽂아 세운 장식.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_SkullPost</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.7</Flammability>
+      <Beauty>-1</Beauty>
+    </statBases>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  <ThingDef ParentName="FurnitureBase">
+    <defName>WW_KA_Fence</defName>
+    <label>녹슨 쇠울타리</label>
+    <description>골목을 막은 녹슨 울타리. 너머는 보이지만 지나갈 수 없다.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <graphicData>
+      <texPath>WW/Building/KA_Fence</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-1</Beauty>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <noRightClickDraftAttack>true</noRightClickDraftAttack>
+    <replaceTags>
+      <li>Wall</li>
+    </replaceTags>
+    <statBases>
+      <WorkToBuild>135</WorkToBuild>
+      <Flammability>1.0</Flammability>
+      <MeditationFocusStrength>0.22</MeditationFocusStrength>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Beauty>-1</Beauty>
+    </statBases>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <blockWind>true</blockWind>
+    <castEdgeShadows>true</castEdgeShadows>
+    <fillPercent>1</fillPercent>
+    <coversFloor>true</coversFloor>
+    <drawStyleCategory>Walls</drawStyleCategory>
+    <tickerType>Never</tickerType>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <neverMultiSelect>true</neverMultiSelect>
+    <useStuffTerrainAffordance>true</useStuffTerrainAffordance>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <holdsRoof>true</holdsRoof>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2000</uiOrder>
+    <staticSunShadowHeight>1.0</staticSunShadowHeight>
+    <blockLight>true</blockLight>
+    <canOverlapZones>false</canOverlapZones>
+    <fertility>0</fertility>
+    <building>
+      <paintable>true</paintable>
+      <isInert>true</isInert>
+      <isWall>true</isWall>
+      <isPlaceOverableWall>true</isPlaceOverableWall>
+      <ai_chillDestination>false</ai_chillDestination>
+      <supportsWallAttachments>true</supportsWallAttachments>
+      <isStuffableAirtight>true</isStuffableAirtight>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Linked/Wall_Blueprint_Atlas</texPath>
+      </blueprintGraphicData>
+      <relatedBuildCommands>
+        <li>Door</li>
+        <li>Autodoor</li>
+        <li>OrnateDoor</li>
+        <li MayRequire="Ludeon.RimWorld.Anomaly">SecurityDoor</li>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">VacBarrier</li>
+        <li>Cooler</li>
+        <li>Vent</li>
+      </relatedBuildCommands>
+    </building>
+    <comps>
+      <li Class="CompProperties_MeditationFocus">
+        <statDef>MeditationFocusStrength</statDef>
+        <focusTypes>
+          <li>Minimal</li>
+        </focusTypes>
+      </li>
+    </comps>
+    <damageMultipliers>
+      <li>
+        <damageDef>Bomb</damageDef>
+        <multiplier>2</multiplier>
+      </li>
+      <li>
+        <damageDef>Thump</damageDef>
+        <multiplier>2</multiplier>
+      </li>
+    </damageMultipliers>
+    <defName>WW_Wall_Sooty</defName>
+    <label>그을린 벽돌벽</label>
+    <description>그을음이 밴 어두운 벽돌벽.</description>
+    <graphicData>
+      <texPath>WW/Wall/Sooty</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <linkType>CornerFiller</linkType>
+      <linkFlags>
+        <li>Wall</li>
+        <li>Rock</li>
+      </linkFlags>
+    </graphicData>
+    <uiIconPath>WW/Wall/Sooty_Icon</uiIconPath>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <costStuffCount>5</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+    </stuffCategories>
+    <colorPerStuff>
+      <li>
+        <stuff>BlocksSandstone</stuff>
+        <color>(1,1,1)</color>
+      </li>
+      <li>
+        <stuff>BlocksGranite</stuff>
+        <color>(1,1,1)</color>
+      </li>
+      <li>
+        <stuff>BlocksLimestone</stuff>
+        <color>(1,1,1)</color>
+      </li>
+      <li>
+        <stuff>BlocksSlate</stuff>
+        <color>(1,1,1)</color>
+      </li>
+      <li>
+        <stuff>BlocksMarble</stuff>
+        <color>(1,1,1)</color>
+      </li>
+    </colorPerStuff>
+  </ThingDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>-1</Beauty>
+      <Flammability>0</Flammability>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_Cobble</defName>
+    <label>젖은 자갈길</label>
+    <description>물기가 마르지 않는 어두운 자갈길.</description>
+    <texturePath>WW/Terrain/Cobble</texturePath>
+    <costList>
+      <BlocksGranite>3</BlocksGranite>
+    </costList>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiOrder>2210</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>-2</Beauty>
+      <Cleanliness>-0.1</Cleanliness>
+      <Flammability>0</Flammability>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_Mud</defName>
+    <label>진흙 뒷길</label>
+    <description>돌이 드문드문 박힌 질척한 뒷길.</description>
+    <texturePath>WW/Terrain/Mud</texturePath>
+    <costList>
+      <BlocksGranite>1</BlocksGranite>
+    </costList>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiOrder>2210</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <renderPrecedence>250</renderPrecedence>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <Flammability>0.22</Flammability>
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>-1</Beauty>
+      <Cleanliness>-0.1</Cleanliness>
+    </statBases>
+    <constructEffect>ConstructWood</constructEffect>
+    <defName>WW_Floor_Grime</defName>
+    <label>때 묻은 마루</label>
+    <description>오래 닦지 않은 어두운 마루.</description>
+    <texturePath>WW/Terrain/Grime</texturePath>
+    <costList>
+      <WoodLog>3</WoodLog>
+    </costList>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <uiOrder>2210</uiOrder>
+  </TerrainDef>
+</Defs>

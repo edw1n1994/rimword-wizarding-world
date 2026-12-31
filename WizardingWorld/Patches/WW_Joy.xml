@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd"><xpath>Defs/JoyGiverDef[defName="Play_Chess"]/thingDefs</xpath><value><li>WW_Joy_WizardChess</li><li>WW_Joy_Bones</li></value></Operation>
+  <Operation Class="PatchOperationAdd"><xpath>Defs/JoyGiverDef[defName="WatchTelevision"]/thingDefs</xpath><value><li>WW_Joy_Wireless</li></value></Operation>
+</Patch>

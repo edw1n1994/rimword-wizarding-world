@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WW_LetterLabelRareBeast>희귀한 마법 생물: {0}</WW_LetterLabelRareBeast>
+  <WW_LetterRareBeast>{0}이(가) 이 지역에 들어왔습니다.\n\n먼저 건드리지 않으면 며칠 안에 떠나지만, 공격하면 매우 위험합니다.</WW_LetterRareBeast>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- 사람에게 마법 부품과 마법 탭을 붙인다. 재능 특성이 없으면 아무것도 보이지 않는다 -->
+  <Operation Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="Human"]/comps</xpath><value><li Class="WizardingWorld.CompProperties_Magic" /></value></Operation>
+  <Operation Class="PatchOperationAdd"><xpath>Defs/ThingDef[@Name="BasePawn"]/inspectorTabs</xpath><value><li>WizardingWorld.ITab_Pawn_Magic</li></value></Operation>
+  <Operation Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="WW_Study_SpellDesk"]/comps</xpath><value><li Class="CompProperties_AffectedByFacilities"><linkableFacilities><li>WW_Study_Pensieve</li></linkableFacilities></li></value></Operation>
+  <Operation Class="PatchOperationAdd"><xpath>Defs/PawnKindDef[defName="WW_ShabbyWizard" or defName="WW_Apprentice" or defName="WW_Herbalist"]</xpath><value><forcedTraits><WW_Trait_Magical>0</WW_Trait_Magical></forcedTraits><weaponTags><li>WW_Wand_Common</li></weaponTags><weaponMoney>500~500</weaponMoney></value></Operation>
+</Patch>

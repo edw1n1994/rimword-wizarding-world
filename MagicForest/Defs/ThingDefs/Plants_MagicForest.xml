@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TreeBase">
+    <defName>WW_Plant_Moonshade</defName>
+    <label>달그늘나무</label>
+    <description>넓은 우산 모양의 짙은 올리브색 나무. 가지 끝에 가느다란 실가지가 늘어져 있다.</description>
+    <graphicData><texPath>Things/Plant/Moonshade</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><Beauty>3</Beauty><BeautyOutdoors>3</BeautyOutdoors></statBases>
+    <plant>
+      <growDays>28</growDays>
+      <harvestWork>1200</harvestWork>
+      <harvestYield>42</harvestYield>
+      <visualSizeRange>1.9~2.5</visualSizeRange>
+      <wildClusterWeight>30</wildClusterWeight>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="TreeBase">
+    <defName>WW_Plant_Silverbark</defName>
+    <label>은껍질나무</label>
+    <description>흰 줄기가 여러 갈래로 자라는 나무. 연한 황록색 잎은 겨울에도 떨어지지 않는다.</description>
+    <graphicData><texPath>Things/Plant/Silverbark</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><Beauty>4</Beauty><BeautyOutdoors>4</BeautyOutdoors></statBases>
+    <plant>
+      <growDays>18</growDays>
+      <harvestWork>1200</harvestWork>
+      <harvestYield>28</harvestYield>
+      <visualSizeRange>1.7~2.2</visualSizeRange>
+      <wildClusterWeight>30</wildClusterWeight>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="TreeBase">
+    <defName>WW_Plant_Stiltroot</defName>
+    <label>뿌리걸음나무</label>
+    <description>굵은 뿌리로 땅 위에 몸을 들어 올린 나무. 밤마다 조금씩 자리를 옮긴다는 소문이 있다.</description>
+    <graphicData><texPath>Things/Plant/Stiltroot</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><Beauty>2</Beauty><BeautyOutdoors>2</BeautyOutdoors></statBases>
+    <plant>
+      <growDays>32</growDays>
+      <harvestWork>1200</harvestWork>
+      <harvestYield>50</harvestYield>
+      <visualSizeRange>1.9~2.4</visualSizeRange>
+      <wildClusterWeight>30</wildClusterWeight>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="TreeBase">
+    <defName>WW_Plant_HollowElder</defName>
+    <label>속빈 고목</label>
+    <description>속이 빈 채 오래 살아남은 나무. 텅 빈 줄기 안에서 희미한 빛이 떠다닌다.</description>
+    <graphicData><texPath>Things/Plant/HollowElder</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><Beauty>3</Beauty><BeautyOutdoors>3</BeautyOutdoors></statBases>
+    <plant>
+      <growDays>45</growDays>
+      <harvestWork>1200</harvestWork>
+      <harvestYield>34</harvestYield>
+      <visualSizeRange>2.2~2.7</visualSizeRange>
+      <wildClusterWeight>30</wildClusterWeight>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="PlantBase">
+    <defName>WW_Plant_Glowcap</defName>
+    <label>푸른갓버섯</label>
+    <description>어두운 곳에서 은은하게 빛나는 버섯.</description>
+    <graphicData><texPath>Things/Plant/Glowcap</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><MaxHitPoints>85</MaxHitPoints><Beauty>4</Beauty><BeautyOutdoors>4</BeautyOutdoors><Nutrition>0.25</Nutrition></statBases>
+    <plant>
+      <fertilityMin>0.05</fertilityMin>
+      <growDays>6</growDays>
+      <maxMeshCount>1</maxMeshCount>
+      <visualSizeRange>0.8~1.2</visualSizeRange>
+      <wildOrder>2</wildOrder>
+      <wildClusterRadius>5</wildClusterRadius>
+      <wildClusterWeight>18</wildClusterWeight>
+    </plant>
+    <comps><li Class="CompProperties_Glower"><glowRadius>3</glowRadius><glowColor>(92,150,150,0)</glowColor></li></comps>
+  </ThingDef>
+  <ThingDef ParentName="PlantBase">
+    <defName>WW_Plant_SilverFern</defName>
+    <label>은고사리</label>
+    <description>잎 뒷면이 은빛인 고사리. 숲 바닥을 덮는다.</description>
+    <graphicData><texPath>Things/Plant/SilverFern</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><MaxHitPoints>85</MaxHitPoints><Beauty>2</Beauty><BeautyOutdoors>2</BeautyOutdoors><Nutrition>0.25</Nutrition></statBases>
+    <plant>
+      <fertilityMin>0.05</fertilityMin>
+      <growDays>4</growDays>
+      <maxMeshCount>1</maxMeshCount>
+      <visualSizeRange>0.8~1.2</visualSizeRange>
+      <wildOrder>2</wildOrder>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="PlantBase">
+    <defName>WW_Plant_Starbell</defName>
+    <label>별초롱꽃</label>
+    <description>종 모양의 작은 보랏빛 꽃. 무리 지어 핀다.</description>
+    <graphicData><texPath>Things/Plant/Starbell</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><MaxHitPoints>85</MaxHitPoints><Beauty>5</Beauty><BeautyOutdoors>5</BeautyOutdoors><Nutrition>0.25</Nutrition></statBases>
+    <plant>
+      <fertilityMin>0.05</fertilityMin>
+      <growDays>3</growDays>
+      <maxMeshCount>9</maxMeshCount>
+      <visualSizeRange>0.45~0.6</visualSizeRange>
+      <wildOrder>1</wildOrder>
+      <wildClusterRadius>4</wildClusterRadius>
+      <wildClusterWeight>10</wildClusterWeight>
+      <purpose>Beauty</purpose>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="BushBase">
+    <defName>WW_Plant_Thornbush</defName>
+    <label>엉킴가시</label>
+    <description>서로 뒤엉켜 자라는 가시덤불. 지나가기 어렵다.</description>
+    <graphicData><texPath>Things/Plant/Thornbush</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><MaxHitPoints>85</MaxHitPoints><Beauty>-1</Beauty><BeautyOutdoors>-1</BeautyOutdoors><Nutrition>0.25</Nutrition></statBases>
+    <plant>
+      <fertilityMin>0.05</fertilityMin>
+      <growDays>5</growDays>
+      <maxMeshCount>1</maxMeshCount>
+      <visualSizeRange>0.9~1.3</visualSizeRange>
+      <wildOrder>2</wildOrder>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="PlantBase">
+    <defName>WW_Plant_MossHump</defName>
+    <label>이끼더미</label>
+    <description>둥글게 부풀어 자란 이끼.</description>
+    <graphicData><texPath>Things/Plant/MossHump</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><MaxHitPoints>85</MaxHitPoints><Beauty>1</Beauty><BeautyOutdoors>1</BeautyOutdoors><Nutrition>0.25</Nutrition></statBases>
+    <plant>
+      <fertilityMin>0.05</fertilityMin>
+      <growDays>4</growDays>
+      <maxMeshCount>4</maxMeshCount>
+      <visualSizeRange>0.5~0.8</visualSizeRange>
+      <wildOrder>1</wildOrder>
+    </plant>
+  </ThingDef>
+  <ThingDef ParentName="PlantBase">
+    <defName>WW_Plant_MistGrass</defName>
+    <label>안개풀</label>
+    <description>가느다란 녹색 풀.</description>
+    <graphicData><texPath>Things/Plant/MistGrass</texPath><graphicClass>Graphic_Random</graphicClass></graphicData>
+    <statBases><MaxHitPoints>85</MaxHitPoints><Beauty>0</Beauty><BeautyOutdoors>0</BeautyOutdoors><Nutrition>0.25</Nutrition></statBases>
+    <plant>
+      <fertilityMin>0.05</fertilityMin>
+      <growDays>2.5</growDays>
+      <maxMeshCount>4</maxMeshCount>
+      <visualSizeRange>0.45~0.75</visualSizeRange>
+      <wildOrder>1</wildOrder>
+    </plant>
+  </ThingDef>
+</Defs>

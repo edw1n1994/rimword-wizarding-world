@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BiomeDef>
+    <defName>WW_Biome_MagicForest</defName>
+    <label>마법숲</label>
+    <description>오래된 마법이 스며든 깊은 숲. 구부러진 고목들이 하늘을 가리고, 빛나는 버섯과 이끼가 바닥을 덮는다. 땅은 기름지지만 나무가 빽빽해 이동이 느리다.</description>
+    <workerClass>MagicForest.BiomeWorker_MagicForest</workerClass>
+    <animalDensity>3.4</animalDensity>
+    <plantDensity>0.72</plantDensity>
+    <settlementSelectionWeight>0.6</settlementSelectionWeight>
+    <movementDifficulty>1.6</movementDifficulty>
+    <lakeBeachTerrain>WW_Terrain_BlackMire</lakeBeachTerrain>
+    <riverbankTerrain>Riverbank</riverbankTerrain>
+    <riverbankSizeRange>6~8</riverbankSizeRange>
+    <texture>World/Biomes/WW_MagicForest</texture>
+    <forageability>1</forageability>
+    <foragedFood>RawBerries</foragedFood>
+    <wildPlantRegrowDays>18</wildPlantRegrowDays>
+    <soundsAmbient><li>Ambient_NightInsects_Standard</li></soundsAmbient>
+    <diseaseMtbDays>48</diseaseMtbDays>
+    <diseases><li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li><li><diseaseInc>Disease_Plague</diseaseInc><commonality>80</commonality></li><li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li><li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>60</commonality></li><li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>40</commonality></li><li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>40</commonality></li><li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li><li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>80</commonality></li><li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li></diseases>
+    <terrainsByFertility><li><terrain>WW_Terrain_LeafLitter</terrain><min>-999</min><max>0.45</max></li><li><terrain>WW_Terrain_DeepMoss</terrain><min>0.45</min><max>0.72</max></li><li><terrain>WW_Terrain_ForestMould</terrain><min>0.72</min><max>999</max></li></terrainsByFertility>
+    <terrainPatchMakers><li><perlinFrequency>0.018</perlinFrequency><isPond>true</isPond><thresholds><li><terrain>WW_Terrain_DeepMoss</terrain><min>0.66</min><max>0.76</max></li><li><terrain>WW_Terrain_BlackMire</terrain><min>0.76</min><max>0.92</max></li><li><terrain>WaterShallow</terrain><min>0.92</min><max>999</max></li></thresholds></li></terrainPatchMakers>
+    <baseWeatherCommonalities><Clear>10</Clear><Fog>6</Fog><Rain>4</Rain><RainyThunderstorm>1</RainyThunderstorm><FoggyRain>4</FoggyRain><SnowGentle>4</SnowGentle><SnowHard>2</SnowHard></baseWeatherCommonalities>
+    <wildPlants><WW_Plant_MistGrass>2.6</WW_Plant_MistGrass><Plant_TallGrass>0.8</Plant_TallGrass><WW_Plant_SilverFern>1.5</WW_Plant_SilverFern><WW_Plant_MossHump>1.1</WW_Plant_MossHump><WW_Plant_Starbell>0.7</WW_Plant_Starbell><WW_Plant_Glowcap>0.35</WW_Plant_Glowcap><WW_Plant_Thornbush>0.5</WW_Plant_Thornbush><WW_Plant_Moonshade>1.0</WW_Plant_Moonshade><WW_Plant_Silverbark>0.65</WW_Plant_Silverbark><WW_Plant_Stiltroot>0.85</WW_Plant_Stiltroot><WW_Plant_HollowElder>0.12</WW_Plant_HollowElder><Plant_Berry>0.06</Plant_Berry><Plant_HealrootWild>0.09</Plant_HealrootWild></wildPlants>
+    <wildAnimals><Hare>0.8</Hare><Squirrel>1</Squirrel><Rat>0.6</Rat><Deer>0.8</Deer><Elk>0.3</Elk><WildBoar>0.5</WildBoar><Raccoon>0.5</Raccoon><Fox_Red>0.12</Fox_Red><Wolf_Timber>0.14</Wolf_Timber><Bear_Grizzly>0.08</Bear_Grizzly><Lynx>0.08</Lynx><Warg>0.05</Warg><Thrumbo>0.01</Thrumbo></wildAnimals>
+  </BiomeDef>
+</Defs>
