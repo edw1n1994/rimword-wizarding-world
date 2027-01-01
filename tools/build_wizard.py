@@ -2,9 +2,9 @@
 import copy,glob,os,sys,tempfile,xml.etree.ElementTree as ET
 from concurrent.futures import ProcessPoolExecutor
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE)
-import ww_art as W, build_forest as F
+import ww_art as W, build_forest as F, ww_env as E
 ROOT=os.path.join(HERE,'..'); MOD=os.path.join(ROOT,'WizardingWorld'); TEX=os.path.join(MOD,'Textures')
-CORE=os.path.expanduser('~/Library/Application Support/Steam/steamapps/common/RimWorld/Data/Core/Defs')
+CORE=E.CORE
 TALL={'Decor_Armour','Clock_Longcase','Column_Ribbed'}
 pad=lambda n:64 if n in TALL else 32
 svg=lambda w,h,g,vb='':f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="{vb or f"0 0 {w} {h}"}">{g}</svg>'
@@ -212,10 +212,18 @@ ABOUT='''<?xml version="1.0" encoding="utf-8"?>
   <author>local</author>
   <packageId>local.wizardingworld</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
   <description>개인용. 벽, 문, 바닥, 가구, 작업대, 의복과 인물 3종을 추가한다. 그림은 모두 새로 그렸다.</description>
 </ModMetaData>
 '''
-def write(p,t): p=os.path.join(MOD,p); os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w').write(t)
+def write(p,t): p=os.path.join(MOD,p); os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(t)
 def defs():
     load(); n={}
     for f,L in (('Buildings',buildings()),('Floors',floors()),('Apparel',apparel()),('PawnKinds',pawns())):

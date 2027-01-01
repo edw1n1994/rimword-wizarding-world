@@ -247,7 +247,7 @@ def floor(k):
     return s
 FLOORS=('Rush','WornFlag','Chequer','HouseCarpet','Lino','Parquet')
 # ---------------------------------------------------------------- 의복: 바닐라 체형 윤곽을 실측한 값 위에 그린다(128px)
-BP={k:sorted((int(y),a,b) for y,(a,b) in v.items()) for k,v in json.load(open(os.path.join(HERE,'body_profile.json'))).items()}
+BP={k:sorted((int(y),a,b) for y,(a,b) in v.items()) for k,v in json.load(open(os.path.join(HERE,'body_profile.json'),encoding='utf-8')).items()}
 TYPES=('Male','Female','Thin','Fat','Hulk'); VIEW={'S':'south','E':'east','N':'north'}
 def outline(t,v,pad,cut,ext,flare):
     """어깨부터 밑단까지의 좌우 윤곽. ext가 있으면 허리 아래를 밑단까지 넓혀 내린다."""

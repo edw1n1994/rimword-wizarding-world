@@ -1,12 +1,11 @@
 """마법숲 모드 만들기: python3 tools/build_forest.py -> MagicForest/"""
 import os,sys,struct,zlib,subprocess,tempfile
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import forest_art as A
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import forest_art as A, ww_env as E
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); MOD=os.path.join(ROOT,'MagicForest'); TEX=os.path.join(MOD,'Textures')
-CH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 def shoot(svg,W,H,out):
-    t=tempfile.mkdtemp(); f=os.path.join(t,'a.html'); open(f,'w').write(f'<!doctype html><meta charset="utf-8"><style>html,body{{margin:0;background:transparent}}svg{{display:block}}</style>{svg}')
+    t=tempfile.mkdtemp(); f=os.path.join(t,'a.html'); open(f,'w',encoding='utf-8').write(f'<!doctype html><meta charset="utf-8"><style>html,body{{margin:0;background:transparent}}svg{{display:block}}</style>{svg}')
     for n in range(4):   # 여러 개를 동시에 띄우면 가끔 죽으므로 다시 시도한다
-        try: subprocess.run([CH,'--headless','--disable-gpu','--hide-scrollbars','--force-device-scale-factor=1','--default-background-color=00000000',f'--window-size={W},{H}',f'--screenshot={out}','file://'+f],check=True,capture_output=True,timeout=25); return
+        try: E.chrome('--hide-scrollbars','--force-device-scale-factor=1','--default-background-color=00000000',f'--window-size={W},{H}',f'--screenshot={os.path.abspath(out)}',E.url(f),check=True,capture_output=True,timeout=25); return
         except (subprocess.CalledProcessError,subprocess.TimeoutExpired):
             if n==3: raise
 def read(f):
@@ -48,7 +47,7 @@ def textures():
         out=os.path.join(TEX,'World/Biomes/WW_MagicForest.png' if n=='World' else f'Terrain/Surfaces/WW_{n}.png'); shoot(f'<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">{A.terrain(k)}</svg>',1024,1024,f); crop(read(f),0,0,1024,1024,out)
     return len(L)+5
 def w(p,t):
-    p=os.path.join(MOD,p); os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w').write('<?xml version="1.0" encoding="utf-8"?>\n'+t.strip()+'\n')
+    p=os.path.join(MOD,p); os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write('<?xml version="1.0" encoding="utf-8"?>\n'+t.strip()+'\n')
 def tree(dn,tex,lab,desc,grow,yld,size,beauty,extra=''):
     return f'''  <ThingDef ParentName="TreeBase">
     <defName>{dn}</defName>
@@ -197,7 +196,7 @@ def defs():
   </Operation>
 </Patch>''')
     os.makedirs(os.path.join(MOD,'Source'),exist_ok=True)
-    open(os.path.join(MOD,'Source','MagicForest.cs'),'w').write('''using System.Collections.Generic;
+    open(os.path.join(MOD,'Source','MagicForest.cs'),'w',encoding='utf-8').write('''using System.Collections.Generic;
 using RimWorld;
 using RimWorld.Planet;
 using Verse;
@@ -267,7 +266,7 @@ namespace MagicForest
     }
 }
 ''')
-    open(os.path.join(MOD,'Source','MagicForest.csproj'),'w').write('''<Project Sdk="Microsoft.NET.Sdk">
+    open(os.path.join(MOD,'Source','MagicForest.csproj'),'w',encoding='utf-8').write('''<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>MagicForest</AssemblyName>
@@ -275,7 +274,6 @@ namespace MagicForest
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <DebugType>none</DebugType>
-    <GameDir Condition="'$(GameDir)'==''">$(HOME)/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorld.app/Contents/MacOS</GameDir>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Assembly-CSharp"><HintPath>$(GameDir)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>

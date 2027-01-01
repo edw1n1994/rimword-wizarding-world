@@ -1,7 +1,7 @@
 """숲속 오두막의 허름한 마법사: 독자 디자인 시안. 64px = 1칸.
 사용: python3 hut_art.py  ->  map.svg/png, sheet.svg/png"""
-import random, subprocess, os, math
-O='#23201d'; CH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+import random, os, sys, math
+O='#23201d'; sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../tools')); import ww_env as E
 HERE=os.path.dirname(os.path.abspath(__file__))
 WOOD,DW,LW='#80603f','#5a422e','#a08058'; ST,DST='#7d7a72','#5f5d57'
 MOSS,DMOSS='#5f6b45','#46513a'; CREAM='#cbbf9f'; OCH='#b08a45'; RUST='#8f5138'; TEAL='#4f7470'; BONE='#d3c9ae'
@@ -223,6 +223,6 @@ def build_sheet():
     return W,H,s
 def save(name,W,H,s):
     svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}"><defs><style>{CSS}</style><radialGradient id="g"><stop offset="0" stop-color="#f0b45c"/><stop offset="1" stop-color="#f0b45c" stop-opacity="0"/></radialGradient></defs>{s}</svg>'
-    f=os.path.join(HERE,name); open(f+'.svg','w').write(svg)
-    subprocess.run([CH,'--headless','--disable-gpu','--hide-scrollbars','--force-device-scale-factor=1',f'--window-size={W},{H}',f'--screenshot={f}.png','file://'+f.replace(' ','%20')+'.svg'],check=True,capture_output=True)
+    f=os.path.join(HERE,name); open(f+'.svg','w',encoding='utf-8').write(svg)
+    E.chrome('--hide-scrollbars','--force-device-scale-factor=1',f'--window-size={W},{H}',f'--screenshot={os.path.abspath(f)}.png',E.url(f+'.svg'),check=True,capture_output=True)
 if __name__=='__main__': save('map',*build_map()); save('sheet',*build_sheet())

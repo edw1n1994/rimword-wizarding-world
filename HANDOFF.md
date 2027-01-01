@@ -1,6 +1,6 @@
 # 작업 인계
 
-기준일은 2026-12-31이다. 새 세션은 이 문서만 읽고 이어서 작업할 수 있어야 한다.
+기준일은 2027-01-01이다. 새 세션은 이 문서만 읽고 이어서 작업할 수 있어야 한다.
 
 ## 1. 프로젝트
 
@@ -14,7 +14,7 @@ RimWorld 1.7(1.7.5028)용 위저딩 월드 모드다. 혼자 쓰는 것을 전�
 | `tools/` | 정의, 그림, 문서를 만드는 Python 도구와 검사 도구 |
 | `시안/` | 예상 화면, 에셋 시트, 도감 HTML |
 
-모든 폴더가 원격 저장소에 있다. 다른 컴퓨터에서 빌드하려면 5절의 게임, Harmony, .NET SDK가 필요하다. 경로는 macOS 기준이다.
+모든 폴더가 원격 저장소에 있다. 다른 컴퓨터에서 빌드하려면 5절의 게임, Harmony, .NET SDK가 필요하다. Windows와 macOS에서 빌드할 수 있다.
 
 ## 2. 현재 상태
 
@@ -74,19 +74,23 @@ RimWorld 1.7(1.7.5028)용 위저딩 월드 모드다. 혼자 쓰는 것을 전�
 
 ## 5. 빌드와 검사
 
-```zsh
-zsh tools/test/run.sh          # 빌드, 정의 검사, 로직 검사
-zsh tools/test/run.sh logic    # 하나만 실행: build, defs, logic
+```sh
+python tools/test/run.py          # 빌드, 정의 검사, 로직 검사
+python tools/test/run.py logic    # 하나만 실행: build, defs, logic
 ```
 
-2026-12-31 실행 결과는 빌드 오류 없음, 정의 12,542개 노드 중 오류 0, 로직 검사 실패 0이다. 검사는 본 모드만 다룬다.
+macOS에서는 `python3`을 쓴다. `zsh tools/test/run.sh`도 같은 일을 한다. 실패가 있거나 검사가 중간에 멈추면 종료 코드가 1이다.
+
+2027-01-01 Windows(게임 1.7.5041, Harmony 3.0) 실행 결과는 빌드 오류 없음, 정의 12,542개 노드 중 오류 0, 로직 검사 실패 0이다. 검사는 본 모드만 다룬다.
 
 | 필요한 것 | 위치 |
 |---|---|
 | .NET 10 SDK | `~/.dotnet/dotnet` (PATH에 없음) |
-| 게임 | `~/Library/Application Support/Steam/steamapps/common/RimWorld` |
+| 게임 | macOS는 `~/Library/Application Support/Steam/steamapps/common/RimWorld`, Windows는 Steam 라이브러리에서 자동으로 찾음 |
 | Harmony | Steam 창작마당 2009463077의 1.7용 |
 | 그림 생성 | Python 3과 Chrome. SVG를 Chrome으로 PNG로 바꾼다. Pillow와 ffmpeg는 없다. |
+
+위치는 `tools/ww_env.py`(Python 도구와 검사)와 `Directory.Build.props`(편집기와 `dotnet build`)에서만 정한다. 다른 곳에 설치했다면 환경 변수 `RIMWORLD_DIR`, `HARMONY_DLL`, `CHROME`, `DOTNET`으로 지정한다. 그림을 다시 만들면 운영체제에 따라 색이 눈에 띄지 않을 만큼 달라져 PNG가 바뀐 것으로 나온다. `tools/spell_encode.swift`(영상 만들기)는 macOS에서만 된다.
 
 ## 6. 생성되는 파일
 

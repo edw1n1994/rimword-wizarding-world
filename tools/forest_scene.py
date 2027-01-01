@@ -2,7 +2,7 @@
 import os,sys,random,re
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(HERE); OUT=os.path.join(ROOT,'시안'); sys.path[:0]=[OUT,HERE]
 import hut_art as H, build_forest as B
-TX='file://'+os.path.join(ROOT,'MagicForest/Textures/').replace(' ','%20'); T=64
+TX=B.E.url(os.path.join(ROOT,'MagicForest/Textures'))+'/'; T=64
 im=lambda p,x,y,w,h:f'<image href="{TX}{p}.png" x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}"/>'
 def pat(n): return f'<pattern id="t{n}" width="512" height="512" patternUnits="userSpaceOnUse">{im("Terrain/Surfaces/WW_"+n,0,0,512,512)}</pattern>'
 def scene():

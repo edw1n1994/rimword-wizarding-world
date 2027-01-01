@@ -10,12 +10,10 @@
     <Nullable>disable</Nullable>
     <DebugType>none</DebugType>
     <!-- 중간 파일(obj)은 모드 폴더 밖에 둔다 -->
-    <Game>$(HOME)/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorld.app/Contents/MacOS</Game>
-    <Harmony>$(HOME)/Library/Application Support/Steam/steamapps/workshop/content/294100/2009463077/1.7/Assemblies/0Harmony.dll</Harmony>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Assembly-CSharp"><HintPath>$(Game)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="$(Game)/UnityStubs.dll;$(Game)/Waylith.dll;$(Game)/Waylith.UnityCompat.dll"><Private>false</Private></Reference>
-    <Reference Include="0Harmony"><HintPath>$(Harmony)</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(GameDir)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)/UnityStubs.dll;$(GameDir)/Waylith.dll;$(GameDir)/Waylith.UnityCompat.dll"><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(HarmonyDll)</HintPath><Private>false</Private></Reference>
   </ItemGroup>
 </Project>

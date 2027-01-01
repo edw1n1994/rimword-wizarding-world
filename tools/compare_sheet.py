@@ -26,5 +26,5 @@ html=f'''<!doctype html><meta charset="utf-8"><style>{H.CSS}
 body{{margin:0;width:1640px;padding:28px 0 0;background:#242624;color:#eee;font-family:"Apple SD Gothic Neo",sans-serif}}h1,h2,.lead{{margin:0 28px}}h1{{font-size:30px}}.lead{{font-size:17px;color:#c9cabf;margin-top:8px}}h2{{font-size:22px;margin-top:26px;margin-bottom:8px}}
 .g{{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:0 28px}}.p{{display:grid;grid-template-columns:1fr 1fr}}.c{{background:#6a5848;border-top:4px solid #a9a593}}.mine{{background:#645344;border-color:#8fae5c}}.a{{height:158px;display:flex;align-items:center;justify-content:center;gap:4px}}p{{margin:0;padding:6px 0 8px;text-align:center;font-size:16px;background:#0005}}.no{{color:#cfc6b8;font-size:15px}}</style>
 <h1>바닐라와 마법숲 에셋 비교표</h1><div class="lead">각 쌍의 왼쪽(회색 띠)이 림월드 원본, 오른쪽(녹색 띠)이 현재 에셋이다. 크기는 보기 좋게 맞춘 것으로 게임 안 비율과 다르다.</div>{rows}<div style="height:28px"></div>'''
-f=tempfile.mktemp('.html'); open(f,'w').write(html); n=sum((len(r)+1)//2 for _,r in S); ht=28+75+len(S)*60+n*207-60
-subprocess.run([B.CH,'--headless','--disable-gpu','--hide-scrollbars',f'--window-size=1640,{ht}',f'--screenshot={OUT}','file://'+f],check=True,capture_output=True,timeout=50)
+f=tempfile.mktemp('.html'); open(f,'w',encoding='utf-8').write(html); n=sum((len(r)+1)//2 for _,r in S); ht=28+75+len(S)*60+n*207-60
+B.E.chrome('--hide-scrollbars',f'--window-size=1640,{ht}',f'--screenshot={os.path.abspath(OUT)}',B.E.url(f),check=True,capture_output=True,timeout=50)

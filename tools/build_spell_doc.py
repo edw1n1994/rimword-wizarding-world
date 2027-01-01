@@ -125,4 +125,4 @@ o.append('''## 9.6 주문별 동작 기준
 | 항목 | 내용 | 현재 처리 |
 |---|---|---|
 | 작업대 마법 | 2장 3.1절의 조리대, 청소함, 재봉기, 포트키, 편지함은 주문이 아니다. | 아직 만들지 않았다. |''')
-p=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../docs/사용/09_마법_수치.md'); open(p,'w').write('\n'.join(o)+'\n'); print(len(o))
+p=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../docs/사용/09_마법_수치.md'); open(p,'w',encoding='utf-8').write('\n'.join(o)+'\n'); print(len(o))

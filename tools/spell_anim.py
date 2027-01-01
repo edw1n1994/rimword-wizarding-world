@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 import ww_sheets as S, build_forest as F, build_wizard as BW
 WK=os.path.abspath(sys.argv[2]); os.makedirs(WK,exist_ok=True)
 FPS,W,H,U,N=30,960,540,80,4; Y=342; CX,TX=236,736; TEX=os.path.abspath(BW.TEX)
-u=lambda p:'file://'+p.replace(' ','%20')
+u=lambda p:F.E.url(p)
 CAST={'Wand':(['AurorCoat'],['Robe3','PointedHat'],''),'Stupefy':(['AurorCoat'],['Robe3','PointedHat'],'스투페파이!'),'Crucio':(['SchoolRobe_Slytherin','PointedHat'],['AurorCoat'],'크루시오!')}
 def prep():
     J=[]

@@ -25,7 +25,7 @@ def pawn(app,v='S',x=0,y=0,body='Male',k=1,beard=False):
     if not hat: s+=C.M(f'M{41+hx} {58+hy}Q{40+hx} {36+hy} {64+hx} {36+hy}Q{88+hx} {36+hy} {87+hx} {58+hy}Q{80+hx} {48+hy} {64+hx} {49+hy}Q{48+hx} {48+hy} {41+hx} {58+hy}Z' if v!='N' else C.el(64+hx,62+hy,24,25),HAIR,sh=False)
     s+=''.join(our(f'Apparel/{a}_{q}',hx,hy,128) for a in hat)
     return f'<g transform="translate({x} {y}) scale({k})">{s}</g>'
-XML=open(BW.MOD+'/Defs/WW_Buildings.xml').read()+open(BW.MOD+'/Defs/WW_Floors.xml').read()+open(BW.MOD+'/Defs/WW_Apparel.xml').read()
+XML=open(BW.MOD+'/Defs/WW_Buildings.xml',encoding='utf-8').read()+open(BW.MOD+'/Defs/WW_Floors.xml',encoding='utf-8').read()+open(BW.MOD+'/Defs/WW_Apparel.xml',encoding='utf-8').read()
 KO=dict(re.findall(r'<defName>WW_(\S+?)</defName>\s*<label>(.*?)</label>',XML)) or {}
 for b in re.split(r'<(?:ThingDef|TerrainDef) ParentName',XML)[1:]:
     n=re.search(r'<defName>WW_(.*?)</defName>',b); l=re.search(r'<label>(.*?)</label>',b); KO[n[1]]=l[1]

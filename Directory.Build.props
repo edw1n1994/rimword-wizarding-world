@@ -1,0 +1,13 @@
+<Project>
+  <!-- 게임과 Harmony의 위치. 찾지 못하면 환경 변수 RIMWORLD_DIR(게임 폴더)과 HARMONY_DLL로 지정한다. 규칙은 tools/ww_env.py와 같다 -->
+  <PropertyGroup>
+    <RimWorldDir>$(RIMWORLD_DIR)</RimWorldDir>
+    <RimWorldDir Condition="'$(RimWorldDir)'=='' and '$(OS)'!='Windows_NT'">$(HOME)/Library/Application Support/Steam/steamapps/common/RimWorld</RimWorldDir>
+    <RimWorldDir Condition="'$(RimWorldDir)'=='' and Exists('D:/SteamLibrary/steamapps/common/RimWorld')">D:/SteamLibrary/steamapps/common/RimWorld</RimWorldDir>
+    <RimWorldDir Condition="'$(RimWorldDir)'==''">C:/Program Files (x86)/Steam/steamapps/common/RimWorld</RimWorldDir>
+    <GameDir Condition="'$(GameDir)'=='' and '$(OS)'=='Windows_NT'">$(RimWorldDir)</GameDir>
+    <GameDir Condition="'$(GameDir)'==''">$(RimWorldDir)/RimWorld.app/Contents/MacOS</GameDir>
+    <HarmonyDll Condition="'$(HarmonyDll)'==''">$(HARMONY_DLL)</HarmonyDll>
+    <HarmonyDll Condition="'$(HarmonyDll)'==''">$(RimWorldDir)/../../workshop/content/294100/2009463077/1.7/Assemblies/0Harmony.dll</HarmonyDll>
+  </PropertyGroup>
+</Project>

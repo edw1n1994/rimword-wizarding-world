@@ -1,5 +1,5 @@
 using System; using System.IO; using System.Linq; using System.Reflection; using System.Xml.Linq; using System.Collections.Generic;
-var d=args[0]; var mod=args[1]; var data=args[2]; var rt=Path.GetDirectoryName(typeof(object).Assembly.Location);
+Console.OutputEncoding=new System.Text.UTF8Encoding(false); var d=args[0]; var mod=args[1]; var data=args[2]; var rt=Path.GetDirectoryName(typeof(object).Assembly.Location);
 var map=Directory.GetFiles(rt,"*.dll").Concat(Directory.GetFiles(d,"*.dll")).Concat(Directory.GetFiles(Path.Combine(mod,"Assemblies"),"*.dll")).GroupBy(Path.GetFileName).Select(g=>g.First());
 using var c=new MetadataLoadContext(new PathAssemblyResolver(map));
 var a=c.LoadFromAssemblyPath(Path.Combine(d,"Assembly-CSharp.dll")); var m=c.LoadFromAssemblyPath(Path.Combine(mod,"Assemblies","WizardingWorld.dll"));
@@ -22,4 +22,4 @@ bool Enum_(Type t,string v)=>v.Split(',').All(w=>t.GetFields().Any(q=>q.Name==w.
 foreach(var f in X(Path.Combine(mod,"Defs"))) foreach(var e in XDocument.Load(f).Root.Elements()){ var t=T(e.Name.LocalName); var pn=e.Attribute("ParentName")?.Value; if(pn!=null&&!parents.Contains(e.Name+":"+pn))Bad("parent "+pn); Walk(e,t,e.Element("defName").Value);
  foreach(var q in e.Descendants().Where(q=>q.Name=="texPath"||q.Name=="texturePath"||q.Name=="uiIconPath"||q.Name=="wornGraphicPath")){ var b=Path.Combine(mod,"Textures",q.Value); if(!q.Value.StartsWith("Things/")&&!q.Value.StartsWith("Terrain/")&&!File.Exists(b+".png")&&!File.Exists(b+"_south.png"))Bad("texture "+q.Value);} }
 foreach(var f in X(Path.Combine(mod,"Defs"))) foreach(var e in XDocument.Load(f).Descendants("wornGraphicPath")) foreach(var s in new[]{"south","east","north"}){ var b=Path.Combine(mod,"Textures",e.Value); if(!File.Exists($"{b}_{s}.png")&&!new[]{"Male","Female","Thin","Fat","Hulk"}.All(z=>File.Exists($"{b}_{z}_{s}.png")))Bad("worn "+e.Value);}
-Console.WriteLine($"checked {n} nodes, bad {bad}");
+Console.WriteLine($"checked {n} nodes, bad {bad}"); return bad>0?1:0;

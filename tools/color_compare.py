@@ -1,5 +1,6 @@
 """바닐라 원본과 마법숲 에셋의 색감을 같은 종류끼리 비교한다. 사용: color_compare.py <바닐라 PNG 폴더> <출력 PNG>"""
 import base64,glob,json,os,re,subprocess,sys,tempfile
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import ww_env as E
 V,OUT=sys.argv[1],os.path.abspath(sys.argv[2]); T=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../MagicForest/Textures')
 PAIRS=[('큰 나무','TreeOakA TreeMapleA TreePoplarA','Moonshade'),('흰 껍질 나무','TreeBirchA','Silverbark'),('침엽·습지 나무','TreePineA TreeCypressA TreeWillowA','Stiltroot'),
 ('풀','GrassA GrassB','MistGrass'),('덤불','BushA BushB','SilverFern'),('가시덤불','BramblesA BramblesB','Thornbush'),('이끼','MossA MossB','MossHump'),('발광버섯','GlowstoolA GlowstoolB BryoluxA','Glowcap'),
@@ -21,9 +22,9 @@ async function stat(us){const im=await Promise.all(us.map(load)),px=[];for(const
  c.insertAdjacentHTML('beforeend',`<div class=t>${t}<br>색상 ${s.H}° 채도 ${s.S} 명도 ${s.L} (${s.p10}~${s.p90})<br>${[s.mean,...s.pal].map((p,k)=>`<i style="background:rgb(${p});${k?'':'width:60px;margin-right:8px'}"></i>`).join('')}</div>`);r.append(c)}document.body.append(r)}
  const p=document.createElement('pre');p.id='J';p.hidden=true;p.textContent=JSON.stringify(out);document.body.append(p)})()'''
 html='<meta charset=utf-8><style>body{margin:0;background:#6b5b48;color:#fff;font:15px sans-serif;width:1700px}.r{display:flex;align-items:center;border-bottom:1px solid #0005;height:124px}h3{width:130px;margin:0 10px}.c{width:770px;display:flex;align-items:center;gap:6px}.i{width:112px;height:112px;object-fit:contain}.t{line-height:24px}i{display:inline-block;width:26px;height:26px}</style><body><script>'+JS.replace('__D__',json.dumps(data))+'</script>'
-f=tempfile.mktemp('.html'); open(f,'w').write(html); C=['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless','--disable-gpu','--virtual-time-budget=8000','--window-size=1700,1500']
-subprocess.run(C+[f'--screenshot={OUT}','file://'+f],stderr=subprocess.DEVNULL,stdout=subprocess.DEVNULL,timeout=50)
-d=subprocess.run(C+['--dump-dom','file://'+f],capture_output=True,text=True,timeout=50).stdout
+f=tempfile.mktemp('.html'); open(f,'w',encoding='utf-8').write(html); C=['--virtual-time-budget=8000','--window-size=1700,1500']
+E.chrome(*C,f'--screenshot={OUT}',E.url(f),stderr=subprocess.DEVNULL,stdout=subprocess.DEVNULL,timeout=50)
+d=E.chrome(*C,'--dump-dom',E.url(f),capture_output=True,encoding='utf-8',timeout=50).stdout
 for l,v,o,a,b in json.loads(re.search(r'<pre id="J"[^>]*>(.*?)</pre>',d,re.S)[1]):
     print(l,*(f"| {n}: H{s['H']} S{s['S']} L{s['L']} ({s['p10']}-{s['p90']}) rgb{s['mean']}" for n,s in ((v,a),(o,b))))
 os.remove(f)
